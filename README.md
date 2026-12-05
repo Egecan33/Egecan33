@@ -6,6 +6,24 @@ I build Python systems that connect language models, data workflows and mathemat
 
 My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**. I am interested in opportunities where reliable software and explicit decision models meet.
 
+## Featured: Egecan's Skills
+
+<p>
+  <a href="https://github.com/Egecan33/egecan-skills"><img alt="Egecan's Skills repository" src="https://img.shields.io/badge/repo-egecan--skills-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Egecan33/egecan-skills/actions/workflows/validate.yml"><img alt="CI status" src="https://github.com/Egecan33/egecan-skills/actions/workflows/validate.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/egecan-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/egecan-skills?style=flat-square&color=0E5C8A"></a>
+  <img alt="24 skills" src="https://img.shields.io/badge/skills-24-0E5C8A?style=flat-square">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4B5E64?style=flat-square">
+</p>
+
+**[Egecan's Skills](https://github.com/Egecan33/egecan-skills)** is an open-source skill catalog for coding agents (Claude Code, Codex and anything that reads `AGENTS.md`), built around one constraint: instructions should cost as little context as possible.
+
+- **Working agreement:** a 229-word `AGENTS.md` block (about 350 tokens) with eight rules for scoping, small diffs, root causes and proof. One `curl` adds it to any repository.
+- **Skill router as retrieval:** one installed skill finds the other 23 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 79% of the time and is in the top three 92% of the time; the README reports the ablation too, including where fusion did not win.
+- **RAG pack:** chunking audit, hybrid retrieval, retrieval metrics with a paired bootstrap (recall, MRR, nDCG), citation checking and failure triage, each with a runnable script.
+- **Ops pack:** pod triage and manifest review for Kubernetes, Dockerfile review and GitHub Actions hardening.
+- **Checked, not claimed:** 210 tests, word budgets for every file enforced in CI, and a validation record that lists what was not run. Scripts use only the Python standard library.
+
 ## Featured: USA Energy Market
 
 <p>
