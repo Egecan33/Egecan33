@@ -19,10 +19,10 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 **[Egecan's Skills](https://github.com/Egecan33/egecan-skills)** is an open-source skill catalog for coding agents (Claude Code, Codex and anything that reads `AGENTS.md`), built around one constraint: instructions should cost as little context as possible.
 
 - **Working agreement:** a 229-word `AGENTS.md` block (about 350 tokens) with eight rules for scoping, small diffs, root causes and proof. One `curl` adds it to any repository.
-- **Skill router as retrieval:** one installed skill finds the other 23 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 79% of the time and is in the top three 92% of the time; the README reports the ablation too, including where fusion did not win.
+- **Skill router as retrieval:** one installed skill finds the other 23 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 79% of the time and is in the top three 94% of the time, and the README reports the ablation.
 - **RAG pack:** chunking audit, hybrid retrieval, retrieval metrics with a paired bootstrap (recall, MRR, nDCG), citation checking and failure triage, each with a runnable script.
 - **Ops pack:** pod triage and manifest review for Kubernetes, Dockerfile review and GitHub Actions hardening.
-- **Checked, not claimed:** 210 tests, word budgets for every file enforced in CI, and a validation record that lists what was not run. Scripts use only the Python standard library.
+- **Tested on real systems:** BM25 reproduces the published BEIR SciFact baseline (nDCG@10 0.667 against 0.665), the linters ran on 26 well-known public repositories without a crash, and pod triage named 12 of 12 planted failures on a live Kubernetes cluster. 250 tests and word budgets for every file run in CI; scripts use only the Python standard library.
 
 ## Featured: USA Energy Market
 
