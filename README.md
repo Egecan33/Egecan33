@@ -22,7 +22,7 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 - **Skill router as retrieval:** one installed skill finds the other 23 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 79% of the time and is in the top three 94% of the time, and the README reports the ablation.
 - **RAG pack:** chunking audit, hybrid retrieval, retrieval metrics with a paired bootstrap (recall, MRR, nDCG), citation checking and failure triage, each with a runnable script.
 - **Ops pack:** pod triage and manifest review for Kubernetes, Dockerfile review and GitHub Actions hardening.
-- **Tested on real systems:** BM25 reproduces the published BEIR SciFact baseline (nDCG@10 0.667 against 0.665), the linters ran on 26 well-known public repositories without a crash, and pod triage named 12 of 12 planted failures on a live Kubernetes cluster. 250 tests and word budgets for every file run in CI; scripts use only the Python standard library.
+- **Tested on real systems:** BM25 reproduces the published BEIR SciFact baseline (nDCG@10 0.667 against 0.665), the linters ran on 26 well-known public repositories without a crash, and pod triage named 12 of 12 planted failures on a live Kubernetes cluster. In live agent sessions on held-out tasks, an agent with the Dockerfile skill found 22 of 22 planted problems in every run against 17 on average without it. 260 tests and word budgets for every file run in CI; scripts use only the Python standard library.
 
 ## Featured: USA Energy Market
 
