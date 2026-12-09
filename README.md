@@ -6,6 +6,22 @@ I build Python systems that connect language models, data workflows and mathemat
 
 My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**. I am interested in opportunities where reliable software and explicit decision models meet.
 
+## Featured: Gabalio's Den
+
+<p>
+  <a href="https://egecan33.github.io/galios-den/play/"><img alt="Play Gabalio's Den in the browser" src="https://img.shields.io/badge/play-in%20the%20browser-C9A227?style=for-the-badge&logo=unity&logoColor=white"></a>
+  <a href="https://github.com/Egecan33/galios-den"><img alt="Gabalio's Den repository" src="https://img.shields.io/badge/repo-galios--den-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Egecan33/galios-den/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/galios-den?style=flat-square&color=0E5C8A"></a>
+  <img alt="Unity, C#, WebGL" src="https://img.shields.io/badge/Unity-C%23%20%C2%B7%20WebGL-4B5E64?style=flat-square">
+</p>
+
+**[Gabalio's Den](https://github.com/Egecan33/galios-den)** (formerly Galio's Den) is a timing-duel roguelite made in Unity, playable [in the browser and on a phone](https://egecan33.github.io/galios-den/play/). A family sends its heirs one at a time into a den: you parry, dodge and counter with taps, swipes and holds, bank gold at each gate or risk it deeper, and when an heir falls a relative with inherited genes carries the name on.
+
+- **Rules apart from the engine:** combat, runs, genes, gear and the economy live in plain C# with no Unity types, covered by more than 1,000 tests; Unity only presents them.
+- **Balance by simulation:** scripted novice, average and perfect players run thousands of descents, and band tests fail the build when a boss or a reward leaves its target range.
+- **Made in code:** the low-poly characters, the interface art and the sound effects are built by C# at runtime instead of imported assets.
+- **Grew from a Java console game:** the original is still in the repository beside the Unity edition.
+
 ## Featured: Egecan's Skills
 
 <p>
