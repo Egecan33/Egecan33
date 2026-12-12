@@ -39,22 +39,23 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 - **Made in code:** the low-poly characters, the interface art and the sound effects are built by C# at runtime instead of imported assets.
 - **Grew from a Java console game:** the original is still in the repository beside the Unity edition.
 
-## Featured: Egecan's Skills
+## Featured: 70-Token Skills
 
 <p>
-  <a href="https://github.com/Egecan33/egecan-skills"><img alt="Egecan's Skills repository" src="https://img.shields.io/badge/repo-egecan--skills-0E5C8A?style=for-the-badge&logo=github"></a>
-  <a href="https://github.com/Egecan33/egecan-skills/actions/workflows/validate.yml"><img alt="CI status" src="https://github.com/Egecan33/egecan-skills/actions/workflows/validate.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/egecan-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/egecan-skills?style=flat-square&color=0E5C8A"></a>
-  <img alt="24 skills" src="https://img.shields.io/badge/skills-24-0E5C8A?style=flat-square">
+  <a href="https://github.com/Egecan33/70-token-skills"><img alt="70-Token Skills repository" src="https://img.shields.io/badge/repo-70--token--skills-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Egecan33/70-token-skills/actions/workflows/validate.yml"><img alt="CI status" src="https://github.com/Egecan33/70-token-skills/actions/workflows/validate.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/70-token-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/70-token-skills?style=flat-square&color=0E5C8A"></a>
+  <img alt="30 skills" src="https://img.shields.io/badge/skills-30-0E5C8A?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4B5E64?style=flat-square">
 </p>
 
-**[Egecan's Skills](https://github.com/Egecan33/egecan-skills)** is an open-source skill catalog for coding agents (Claude Code, Codex and anything that reads `AGENTS.md`), built around one constraint: instructions should cost as little context as possible.
+**[70-Token Skills](https://github.com/Egecan33/70-token-skills)** puts 30 agent skills on call for about 70 tokens of context. It is an open-source skill catalog for coding agents (Claude Code, Codex and anything that reads `AGENTS.md`), built around one constraint: instructions should cost as little context as possible.
 
 - **Working agreement:** a 229-word `AGENTS.md` block (about 350 tokens) with eight rules for scoping, small diffs, root causes and proof. One `curl` adds it to any repository.
-- **Skill router as retrieval:** one installed skill finds the other 23 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 79% of the time and is in the top three 94% of the time, and the README reports the ablation.
+- **Skill router as retrieval:** one installed skill finds the other 29 on disk with BM25, character n-grams and reciprocal rank fusion, so only one description stays in context. On held-out queries in English and Turkish the right skill is ranked first 80% of the time and is in the top three 94% of the time, and the README reports the ablation.
 - **RAG pack:** chunking audit, hybrid retrieval, retrieval metrics with a paired bootstrap (recall, MRR, nDCG), citation checking and failure triage, each with a runnable script.
-- **Ops pack:** pod triage and manifest review for Kubernetes, Dockerfile review and GitHub Actions hardening.
+- **Ops pack:** pod triage and manifest review for Kubernetes, Dockerfile review, GitHub Actions hardening, SQL migration review and flaky-test triage.
+- **Web pack:** HTML accessibility audit against WCAG 2.2 and HTTP security header review.
 - **Tested on real systems:** BM25 reproduces the published BEIR SciFact baseline (nDCG@10 0.667 against 0.665), the linters ran on 26 well-known public repositories without a crash, and pod triage named 12 of 12 planted failures on a live Kubernetes cluster. In live agent sessions on held-out tasks, an agent with the Dockerfile skill found 22 of 22 planted problems in every run against 17 on average without it. 260 tests and word budgets for every file run in CI; scripts use only the Python standard library.
 
 ## Featured: USA Energy Market
