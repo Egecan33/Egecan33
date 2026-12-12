@@ -6,6 +6,23 @@ I build Python systems that connect language models, data workflows and mathemat
 
 My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**. I am interested in opportunities where reliable software and explicit decision models meet.
 
+## Featured: Balance-Anything
+
+<p>
+  <a href="https://github.com/Egecan33/balance-anything"><img alt="Balance-Anything repository" src="https://img.shields.io/badge/repo-balance--anything-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://egecan33.github.io/balance-anything/"><img alt="Live balance reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
+  <a href="https://github.com/Egecan33/balance-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/balance-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/balance-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/balance-anything?style=flat-square&color=0E5C8A"></a>
+  <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
+</p>
+
+**[Balance-Anything](https://github.com/Egecan33/balance-anything)** simulates any game and tests its balance. A game's rules become a small headless model, bots of different skill play it thousands of times, and the results are tested against bands the designer sets, such as "going first wins 47–53% of mirror matches". `ba check` fails the build when a band breaks; `ba tune` searches the game's numbers for a setting that passes. It ships as a skill for coding agents (Claude Code, Codex and anything that reads `AGENTS.md`).
+
+- **Balance as a test:** every metric carries a 95% interval, and a band passes only when the whole interval is inside it. Matches are seeded, so the same seed gives the same numbers on any machine.
+- **The meta, solved:** every deck or unit plays every other, and the matchup matrix is solved exactly as a zero-sum game by linear programming. An option that loses to the equilibrium field is flagged as dead.
+- **A tuner that checks itself:** it replays identical matches under each setting and reports on seeds the search never saw. In the three example games it took a card game's first-player win rate from 74.7% to 50.2%, a roguelite's new-player clear rate from 1.8% to 10.6%, and an auto-battler from five dead units out of six to none.
+- **Numbers from runs:** the README tables are written by a script that plays the matches, and CI fails when they disagree with a fresh run.
+
 ## Featured: Gabalio's Den
 
 <p>
