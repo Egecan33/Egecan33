@@ -6,6 +6,23 @@ I build Python systems that connect language models, data workflows and mathemat
 
 My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**. I am interested in opportunities where reliable software and explicit decision models meet.
 
+## Featured: Puzzle-Anything
+
+<p>
+  <a href="https://github.com/Egecan33/puzzle-anything"><img alt="Puzzle-Anything repository" src="https://img.shields.io/badge/repo-puzzle--anything-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://egecan33.github.io/puzzle-anything/"><img alt="Live level reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
+  <a href="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/puzzle-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/puzzle-anything?style=flat-square&color=0E5C8A"></a>
+  <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
+</p>
+
+**[Puzzle-Anything](https://github.com/Egecan33/puzzle-anything)** turns the rules of a puzzle into a level pack. You write the rules and a generator that scatters pieces at random; the tool solves every level in full, measures how hard it is, and picks the levels that sit on the difficulty curve you ask for. `pz check` solves the pack again and fails the build when a level is unsolvable, duplicated or off the curve. It ships as a skill for coding agents, and is the sibling of Balance-Anything below.
+
+- **Solvable by proof:** each level's whole state space is explored, so the shortest solution is exact. In the crate-pushing example 89% of 6,000 random rooms were impossible; the 30-level pack has none.
+- **Difficulty with a meaning:** the share of moves a simulated player must get right to clear the level half the time. The crate pack lands within 0.09 points of its sawtooth curve on average.
+- **Checked against known mathematics:** on the 8-puzzle the solver reproduces the 181,440 reachable positions, the 31-move maximum and the parity rule for unsolvable shuffles.
+- **A report you can play:** every level in the [live reports](https://egecan33.github.io/puzzle-anything/) has a solution player.
+
 ## Featured: Balance-Anything
 
 <p>
