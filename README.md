@@ -6,22 +6,22 @@ I build Python systems that connect language models, data workflows and mathemat
 
 My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**. I am interested in opportunities where reliable software and explicit decision models meet.
 
-## Featured: Puzzle-Anything
+## Featured: Migrate-Anything
 
 <p>
-  <a href="https://github.com/Egecan33/puzzle-anything"><img alt="Puzzle-Anything repository" src="https://img.shields.io/badge/repo-puzzle--anything-0E5C8A?style=for-the-badge&logo=github"></a>
-  <a href="https://egecan33.github.io/puzzle-anything/"><img alt="Live level reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
-  <a href="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/puzzle-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/puzzle-anything?style=flat-square&color=0E5C8A"></a>
+  <a href="https://github.com/Egecan33/migrate-anything"><img alt="Migrate-Anything repository" src="https://img.shields.io/badge/repo-migrate--anything-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://egecan33.github.io/migrate-anything/"><img alt="Live migration reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
+  <a href="https://github.com/Egecan33/migrate-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/migrate-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/migrate-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/migrate-anything?style=flat-square&color=0E5C8A"></a>
   <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
 </p>
 
-**[Puzzle-Anything](https://github.com/Egecan33/puzzle-anything)** turns the rules of a puzzle into a level pack. You write the rules and a generator that scatters pieces at random; the tool solves every level in full, measures how hard it is, and picks the levels that sit on the difficulty curve you ask for. `pz check` solves the pack again and fails the build when a level is unsolvable, duplicated or off the curve. It ships as a skill for coding agents, and is the sibling of Balance-Anything below.
+**[Migrate-Anything](https://github.com/Egecan33/migrate-anything)** makes the old system the judge of a port or rewrite. `mga record` saves what the old code does on hand-written and generated inputs, `mga compare` replays them on the new code and fails the build on any difference. It ships as a skill, so a coding agent can carry a migration through on its own and ask a person only when it has to.
 
-- **Solvable by proof:** each level's whole state space is explored, so the shortest solution is exact. In the crate-pushing example 89% of 6,000 random rooms were impossible; the 30-level pack has none.
-- **Difficulty with a meaning:** the share of moves a simulated player must get right to clear the level half the time. The crate pack lands within 0.09 points of its sawtooth curve on average.
-- **Checked against known mathematics:** on the 8-puzzle the solver reproduces the 181,440 reachable positions, the 31-move maximum and the parity rule for unsolvable shuffles.
-- **A report you can play:** every level in the [live reports](https://egecan33.github.io/puzzle-anything/) has a solution player.
+- **Any two things that should behave the same:** a program in any language, an HTTP service started for the test or already running on another platform, a Python function.
+- **Differences you can read:** each failing input is shrunk to the smallest one that still differs. In the JavaScript-to-Python example a first port differed on 162 outputs, and the smallest case is a single emoji.
+- **Small enough for an agent's context:** `mga status` names the one next step in about 250 characters.
+- **Many services, many secrets:** one cutover board for all services, and a settings comparison that prints names and never values.
 
 ## Featured: Balance-Anything
 
@@ -99,6 +99,23 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 | Q1 2027 | Settlement rule tables, `usgrid` on PyPI, a battery arbitrage backtester, the dashboard on GitHub Pages |
 | Q2 2027 | FTR and congestion analytics, a capacity auction model, live market panels in lessons |
 | H2 2027 | Interconnection-queue and data-center tracker, forecast baselines, a podcast prediction scoreboard, a cited Q&A agent and MCP server |
+
+## Featured: Puzzle-Anything
+
+<p>
+  <a href="https://github.com/Egecan33/puzzle-anything"><img alt="Puzzle-Anything repository" src="https://img.shields.io/badge/repo-puzzle--anything-0E5C8A?style=for-the-badge&logo=github"></a>
+  <a href="https://egecan33.github.io/puzzle-anything/"><img alt="Live level reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
+  <a href="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/puzzle-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/puzzle-anything?style=flat-square&color=0E5C8A"></a>
+  <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
+</p>
+
+**[Puzzle-Anything](https://github.com/Egecan33/puzzle-anything)** turns the rules of a puzzle into a level pack. You write the rules and a generator that scatters pieces at random; the tool solves every level in full, measures how hard it is, and picks the levels that sit on the difficulty curve you ask for. `pz check` solves the pack again and fails the build when a level is unsolvable, duplicated or off the curve. It ships as a skill for coding agents, and is the sibling of Balance-Anything above.
+
+- **Solvable by proof:** each level's whole state space is explored, so the shortest solution is exact. In the crate-pushing example 89% of 6,000 random rooms were impossible; the 30-level pack has none.
+- **Difficulty with a meaning:** the share of moves a simulated player must get right to clear the level half the time. The crate pack lands within 0.09 points of its sawtooth curve on average.
+- **Checked against known mathematics:** on the 8-puzzle the solver reproduces the 181,440 reachable positions, the 31-move maximum and the parity rule for unsolvable shuffles.
+- **A report you can play:** every level in the [live reports](https://egecan33.github.io/puzzle-anything/) has a solution player.
 
 ## Forge: local deck builders for card games
 
