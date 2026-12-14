@@ -56,6 +56,24 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 - **Made in code:** the low-poly characters, the interface art and the sound effects are built by C# at runtime instead of imported assets.
 - **Grew from a Java console game:** the original is still in the repository beside the Unity edition.
 
+## Featured: Design Conductor
+
+<p>
+  <a href="https://github.com/Egecan33/design-conductor"><img alt="Design Conductor repository" src="https://img.shields.io/badge/repo-design--conductor-7A3E9D?style=for-the-badge&logo=github"></a>
+  <a href="https://github.com/Egecan33/design-conductor/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/design-conductor/actions/workflows/ci.yml/badge.svg?branch=main"></a>
+  <a href="https://github.com/Egecan33/design-conductor/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/design-conductor?style=flat-square&color=7A3E9D"></a>
+  <img alt="18 rulings" src="https://img.shields.io/badge/rulings-18-7A3E9D?style=flat-square">
+  <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4B5E64?style=flat-square">
+</p>
+
+**[Design Conductor](https://github.com/Egecan33/design-conductor)** is one router over the three leading design skill packs for coding agents (Emil Kowalski's skills, Impeccable and taste-skill), with a numbered ruling for every place they disagree.
+
+- **Surface first:** the task is named `marketing`, `product`, `native` or `game`, and goes to the pack that owns that surface, by exact skill or command.
+- **18 rulings:** springs, durations, easing curves, Inter, contrast, line length and modals each get one value per surface, with the upstream file it comes from.
+- **Ground the packs leave open:** original skills for in-game HUDs, charts and design tokens.
+- **Checks, no dependencies:** a linter for the machine-checkable rulings, a CSS-to-DTCG token exporter with contrast pairs, and an install checker, all in standard-library Python.
+- **Linked, not copied:** upstream packs stay in their own repositories; a lock file pins the commits the rulings were written against.
+
 ## Featured: 70-Token Skills
 
 <p>
