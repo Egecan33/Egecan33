@@ -12,7 +12,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
   <a href="https://github.com/Egecan33/migrate-anything"><img alt="Migrate-Anything repository" src="https://img.shields.io/badge/repo-migrate--anything-0E5C8A?style=for-the-badge&logo=github"></a>
   <a href="https://egecan33.github.io/migrate-anything/"><img alt="Live migration reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
   <a href="https://github.com/Egecan33/migrate-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/migrate-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/migrate-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/migrate-anything?style=flat-square&color=0E5C8A"></a>
   <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
 </p>
 
@@ -29,7 +28,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
   <a href="https://github.com/Egecan33/balance-anything"><img alt="Balance-Anything repository" src="https://img.shields.io/badge/repo-balance--anything-0E5C8A?style=for-the-badge&logo=github"></a>
   <a href="https://egecan33.github.io/balance-anything/"><img alt="Live balance reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
   <a href="https://github.com/Egecan33/balance-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/balance-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/balance-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/balance-anything?style=flat-square&color=0E5C8A"></a>
   <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
 </p>
 
@@ -45,7 +43,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 <p>
   <a href="https://egecan33.github.io/galios-den/play/"><img alt="Play Gabalio's Den in the browser" src="https://img.shields.io/badge/play-in%20the%20browser-C9A227?style=for-the-badge&logo=unity&logoColor=white"></a>
   <a href="https://github.com/Egecan33/galios-den"><img alt="Gabalio's Den repository" src="https://img.shields.io/badge/repo-galios--den-0E5C8A?style=for-the-badge&logo=github"></a>
-  <a href="https://github.com/Egecan33/galios-den/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/galios-den?style=flat-square&color=0E5C8A"></a>
   <img alt="Unity, C#, WebGL" src="https://img.shields.io/badge/Unity-C%23%20%C2%B7%20WebGL-4B5E64?style=flat-square">
 </p>
 
@@ -61,7 +58,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 <p>
   <a href="https://github.com/Egecan33/design-conductor"><img alt="Design Conductor repository" src="https://img.shields.io/badge/repo-design--conductor-7A3E9D?style=for-the-badge&logo=github"></a>
   <a href="https://github.com/Egecan33/design-conductor/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/design-conductor/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/design-conductor/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/design-conductor?style=flat-square&color=7A3E9D"></a>
   <img alt="18 rulings" src="https://img.shields.io/badge/rulings-18-7A3E9D?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4B5E64?style=flat-square">
 </p>
@@ -79,7 +75,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
 <p>
   <a href="https://github.com/Egecan33/70-token-skills"><img alt="70-Token Skills repository" src="https://img.shields.io/badge/repo-70--token--skills-0E5C8A?style=for-the-badge&logo=github"></a>
   <a href="https://github.com/Egecan33/70-token-skills/actions/workflows/validate.yml"><img alt="CI status" src="https://github.com/Egecan33/70-token-skills/actions/workflows/validate.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/70-token-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/70-token-skills?style=flat-square&color=0E5C8A"></a>
   <img alt="30 skills" src="https://img.shields.io/badge/skills-30-0E5C8A?style=flat-square">
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-4B5E64?style=flat-square">
 </p>
@@ -124,7 +119,6 @@ My toolkit includes **Python, FastAPI, Docker, Airflow, PostgreSQL and Gurobi**.
   <a href="https://github.com/Egecan33/puzzle-anything"><img alt="Puzzle-Anything repository" src="https://img.shields.io/badge/repo-puzzle--anything-0E5C8A?style=for-the-badge&logo=github"></a>
   <a href="https://egecan33.github.io/puzzle-anything/"><img alt="Live level reports" src="https://img.shields.io/badge/see-live%20reports-C9A227?style=for-the-badge"></a>
   <a href="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml"><img alt="CI status" src="https://github.com/Egecan33/puzzle-anything/actions/workflows/ci.yml/badge.svg?branch=main"></a>
-  <a href="https://github.com/Egecan33/puzzle-anything/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/Egecan33/puzzle-anything?style=flat-square&color=0E5C8A"></a>
   <img alt="Python, no dependencies" src="https://img.shields.io/badge/Python-no%20dependencies-4B5E64?style=flat-square">
 </p>
 
